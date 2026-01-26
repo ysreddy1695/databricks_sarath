@@ -1,0 +1,9 @@
+{
+	"name": "azuresouthindiadf",
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "aa4ef306-8c36-477b-aaa1-6db7818f1ee5",
+		"tenantId": "9c1eb66a-96df-48f9-bfb9-12af3791082d"
+	}
+}
