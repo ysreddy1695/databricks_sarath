@@ -1,0 +1,6 @@
+{
+	"name": "integrationRuntimeGittoAzure",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}
